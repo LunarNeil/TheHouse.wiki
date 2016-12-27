@@ -1,24 +1,14 @@
 Welcome to The House!
 
-This is a modification of the Delve Deeper boardgame created after playing several similar games (The Cave, Descent, Super Dungeon Explore, The Vast) and identifying what aspects of the game were the most fun and which were better done as different games.
-
-Primarily, the creation of DDBG from three different concepts (Monster Carcassone + Political Intrigue + Fantasy Spelunking) can be undone.
-
-Monster Carcassone is what The Vast is, and I'd rather make house rules for that than put out a nearly identical product.
-
-The political aspect is fun with the Dwarf Factions, but it was consuming most of the design space. A slimmed-down card game version exists as The Prince, which might be a better experience.
-
-Fantasy Spelunking is an idea I had early on, and after playing The Vast, really think I could do better than the competition out there.  That's what The House is.
+This is a modification of the Delve Deeper boardgame created after playing several similar games (The Cave, Descent, Super Dungeon Explore, The Vast) and identifying what aspects of the game were the most fun and which were better done as different games. This game is what comes from taking a few of those aspects (Fantasy Spelunking and Story Questing) and trimming them down to the basics.
 
 * [[Designer misc. Notes]]
 
 ### The Premise
 
-The House is a game played by at least two players: heroes and The House.
+The House is a haunted Victorian Gothic residence that warps as you explore it, tempting heroes with treasures and slowly draining the humanity out of them. One player plays the House. Everyone else chooses a Hero and enter the House as part of an expedition. They begin as allies, probably end as enemies, and if any survive and escape the house then they win.
 
-The House is a haunted Victorian Gothic residence that warps as you explore it, tempting the heroes with treasures and slowly draining the humanity out of them. The heroes begin allies, probably end as enemies, and if any survive and escape the house then they win.
-
-Play begins on a door tile. Heroes enter through a door into a corridor or a room. These rooms are created from a stack of richly detailed tiles arranged strategically by The House player. The heroes move their characters around to explore the room, defeat the dangers, expend resources, gather treasures, and move onward through another available door. This creates a new section. When all heroes enter the new section, the explored section of House is wiped off the map. Tiles are continually recycled until the end of the game.
+Play occurs in rooms or corridors of The House, accessed through Doors. These rooms are created from a stack of richly detailed tiles arranged strategically by The House player. The heroes move their characters around to explore the room, defeat the dangers, expend resources, gather treasures, and move onward through another available door. Opening a new door creates a new room or corridor. When all heroes enter a new section, the old explored sections of House are wiped off the map. Tiles are continually recycled until the end of the game.
 
 * There may be a 'bet' or a 'boast' mechanic to raise your rewards in exchange for upping the dangers.
 * There may be a "Humanity" resource to track how much you have given up to the House.
@@ -44,3 +34,17 @@ The idea behind the Victorian Gothic setting is that it stands out from the pack
 I personally like the Castlevania-style Gothic Horror setting and am shocked you see it so rarely in games, or so rarely done well. People enjoy it even though it is not scary in the slightest. Steampunk has some crossover in setting but very little in theme. The only really successful representatives I can point to are Bloodborne, Castlevania, and some of the more retro Lovecraft stuff.
 
 So the combination of familiar elements, with minimal thematic competition, and good synergy between mechanics, theme, and visuals, would make this a really nice combination. Not as elegant in its simplicity as Warriors vs Evil Cave, but there is a ton of potentially awesome design space here.
+
+### Setting Benefits and Drawbacks
+
+Landscape: Gothic Manors can have exciting grand interiors which would look very colorful and interesting. They also risk looking extremely boring to battle your way through. Well-lit spaces are pretty, but they aren't threatening. Dark, ruined corridors are menacing but not strictly more interesting than a cave. Notable objects and rooms (long dining tables, suits of armor, staircases) would not recycle or tile as sensibly as basic corridors. One would need to make the interior terrain interesting to look at without being reliant on the art assets printed on the tiles. 
+
+Mystery: Gothic horror has a sense of the unknown that makes it work very well as a setup for mystery. Exploring for secrets, hidden passageways, forgotten relics makes for excellent play. Potential exists for fun story elements, but stories don't repeat well. There is a lot of fuss involved in dropping clues and relics and creating interesting clutter.
+
+Heroes: Heroes can come from a wide variety of backgrounds in this setting. Some can be adventurers by nature, and others could be scholars and antiquarians. By playing on theme, our player heroes could be extremely unique and fun, or they could be hard to "get" and feel confusing. It is a drawback that there are no iconic heroes to draw on. The monsters and villains are much better known. You want someone to look at a character sheet and go "I want to play this one, and I totally know what to do." Creating exciting heroes is harder when you can't fall back on Knight, Wizard, Thief, Ranger.
+
+Antagonists: The monsters faced by Victorian Heroes are often far more dangerous than the ones faced by a fantasy character. Lovecraftian ur-dieties and Byronic evil demigods like Dracula are common, and much is made of the fear of internal corruption. This gives us carte blanche to make whatever monstrosity we want. I am not even certain that monsters are strictly necessary.
+
+Resources: Exhausting player resources is a great way to drive them into stupid or self-destructive behavior. Tracking the supplies of Fantasy heroes is easy because they make no sense anyway. Gothic resources are much harder to make interesting because they have a firmer basis in reality. Food and drink can be an issue, but even in a house the size of Castlevania it seems pedantic to track hunger. Gear like ropes are sensible in a cave but often not in a residence. Light can be an issue, but even if your lamplight fades you should be able to light some torches.
+
+Victory: Winning the game is somewhat more complex than a standard fantasy quest setup. I think it is not impossible to imagine the heroes going down, defeating a source of ancient evil before it can plunge the world into a second dark age, and then escaping back to a world of modernity as dawn begins to break. But I do think that there's something a little less compelling about grabbing all the candlesticks from Dracula's best silver set than there is from pilfering from an ancient cave.
