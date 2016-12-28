@@ -50,3 +50,11 @@ Antagonists: The monsters faced by Victorian Heroes are often far more dangerous
 Resources: Exhausting player resources is a great way to drive them into stupid or self-destructive behavior. Tracking the supplies of Fantasy heroes is easy because they make no sense anyway. Gothic resources are much harder to make interesting because they have a firmer basis in reality. Food and drink can be an issue, but even in a house the size of Castlevania it seems pedantic to track hunger. Gear like ropes are sensible in a cave but often not in a residence. Light can be an issue, but even if your lamplight fades you should be able to light some torches.
 
 Victory: Winning the game is somewhat more complex than a standard fantasy quest setup. I think it is not impossible to imagine the heroes going down, defeating a source of ancient evil before it can plunge the world into a second dark age, and then escaping back to a world of modernity as dawn begins to break. But I do think that there's something a little less compelling about grabbing all the candlesticks from Dracula's best silver set than there is from pilfering from an ancient cave.
+
+### Character List
+* [[The Romantic Heroine]]
+* [[The Literary Maiden]]
+* [[The Byronic Hero]]
+* [[The Highwayman]]
+* [[The Monstrous Doctor]]
+* [[The Corrupt Clergy]]
