@@ -10,6 +10,7 @@ The House is a haunted Victorian Gothic residence that warps as you explore it, 
 
 Play occurs in rooms or corridors of The House, accessed through Doors. These rooms are created from a stack of richly detailed tiles arranged strategically by The House player. The heroes move their characters around to explore the room, defeat the dangers, expend resources, gather treasures, and move onward through another available door. Opening a new door creates a new room or corridor. When all heroes enter a new section, the old explored sections of House are wiped off the map. Tiles are continually recycled until the end of the game.
 
+* There may be an Expedition theme which highlights the time and difficulty if traveling to the House.
 * There may be a 'bet' or a 'boast' mechanic to raise your rewards in exchange for upping the dangers.
 * There may be a "Humanity" resource to track how much you have given up to the House.
 * There may be a "Dark Secrets" story card deck which change player scoring conditions as they lose Humanity.
