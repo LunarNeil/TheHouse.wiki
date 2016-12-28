@@ -15,7 +15,8 @@ Play occurs in rooms or corridors of The House, accessed through Doors. These ro
 * There may be a "Dark Secrets" story card deck which change player scoring conditions as they lose Humanity.
 * There may be rules to track what "floor" you are currently exploring.
 * There may be rules to track the room number you are currently exploring.
-* There may be unique configurations, or unique tiles, always used on certain floors or room numbers.
+* There may be a "passage of time" mechanic which either spurs player activity, drains resources, or tracks progress.
+* There may be unique configurations, or unique tiles, always used on certain floors, days, or room numbers.
 * There may be a final antagonist at the end of the House for you to fight.
 * There may be a special item, like a Heart of the House, for you to capture and escape with.
 * There may be a Player Faction of monsters which wants to escape the House and also eat the heroes.
