@@ -1,4 +1,4 @@
-# **THE HOUSE**
+# The Dark Heart of **THE HOUSE**
 
 This is a modification of the Delve Deeper boardgame created after playing several similar games (The Cave, Descent, Super Dungeon Explore, The Vast) and identifying what aspects of the game were the most fun and which were better done as different games. This game is what comes from taking a few of those aspects (Fantasy Spelunking and Story Questing) and trimming them down to the basics.
 
