@@ -24,7 +24,13 @@ First, exploration itself should be challenging. This makes expansion also a thr
 
 How does the house challenge players? I would say that expansion is the major way of challenging them. Creating new rooms, reorganizing the old ones, and changing the landscape are ways for the house to literally move the goalposts further away. If the house is treacherous to explore, easy to get lost in, and if time is important, then even an otherwise inactive house can threaten you by making your journey take longer. 
 
+This also makes expansion a form of punishment, rather than the reward and core game mechanic. This would suggest that keeping the house from expanding would be a reward, and that the house does not expand continually. That is actually an interesting concept because it allows us to imagine a situation where the house has a "natural state" where it is predictable and static.
 
+I think this concept is a useful oddity. Useful because it supports the premise (of an angry haunted house) and because it creates a context-ready explanation for how you advance through the game and reach the end of a house that has no end. If the house does, in fact, have a natural state and some degree of underlying predictability then the adventurers can actually attempt to plot a path through it. This makes the House desire to throw players off the path and block them, and if this "pathing duel" between explorers and the house underlies most of the danger then the core concepts work together.
+
+It also gives the house a "defeated" posture where a room it tried to block can be reached, leading to people advancing when it had wanted them not to. Instead of collecting items, the actual goal is getting forward. This makes things much more coherent as an exploration and adventure game.
+
+It also allows for more "exploration" hazards to be relevant. The biggest exploration hazards are getting lost, getting separated, getting hurt, and running low on supplies. If players are making decisions that allow them to be separated, or if the house has some rules to where it can place rooms so that you can get lost but still find your way back, and if there are trackable resources, then the game makes a more coherent "sense" in play.
 
 ### The Premise
 
