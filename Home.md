@@ -4,6 +4,28 @@ This is a modification of the Delve Deeper boardgame created after playing sever
 
 * [[Designer misc. Notes]]
 
+### The Core Gameplay Loop
+Players are taking the role of adventurers on an expedition to defeat an evil. That's the premise, and the context for their actions. Given that the house expands, and an evil is threatening them, their main verb should be exploration. This exploration makes perfect sense for the genre, the game, and the obvious goals of the players. It also meshes perfectly with expansion.  The house expands, the players explore, the house expands, the players explore...
+
+That's a perfected loop, but it has very little variety. The idea of the house threatening the players served to keep the house feeling menacing, and to empower the house player to do more than automate the house growth. But where does that go?
+
+The house expands, the players explore, the house threatens, the house expands....
+
+In this loop, players may feel that the threat of the house is to dissuade exploration, and that expansion is a consequence of triggering a threat. That doesn't give the players a reward, except perhaps winning, and makes the actual play of the game feel unrewarding. Investigating exciting new rooms should be part of the fun, and a reward aspect, not part of the penalty. So we need to adjust the loop to discourage negative conditioning, to provide the right kinds of challenges, and to provide a reward path. We should also put the players in the position of instigators, not reactors.
+
+* The Players Explore 
+* The House Expands
+
+Then, let us think. What do the players want, excitement aside, to happen so they can win? The adventurers want to reach the bottom or the end and fight the final battle with as little trouble as possible. The house wants the adventurers to fail. We need the house to be able to challenge the players, and the players need ways of circumventing the house's challenges. The game also benefits when all players feel a sense of looming dread and desperation, so a way of increasing tension slowly is needed.
+
+How can we address those needs (tension, challenge, failure, final conflict) with as few additions as possible? The two loop verbs we have right now are Exploration and Expansion.
+
+First, exploration itself should be challenging. This makes expansion also a threat. Second, tension should build over periods of relative calm. Third, failure should be possible if the adventurers are unable to overcome the challenge of exploration. Lastly, the final conflict should happen when the players overcome the challenge of exploring the house.
+
+How does the house challenge players? I would say that expansion is the major way of challenging them. Creating new rooms, reorganizing the old ones, and changing the landscape are ways for the house to literally move the goalposts further away. If the house is treacherous to explore, easy to get lost in, and if time is important, then even an otherwise inactive house can threaten you by making your journey take longer. 
+
+
+
 ### The Premise
 
 The House is a haunted Victorian Gothic residence that warps as you explore it, tempting heroes with treasures and slowly draining the humanity out of them. One player plays the House. Everyone else chooses a Hero and enter the House as part of an expedition. They begin as allies, probably end as enemies, and if any survive and escape the house then they win.
