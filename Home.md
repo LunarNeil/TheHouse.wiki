@@ -6,11 +6,11 @@ This is a modification of the Delve Deeper boardgame created after playing sever
 
 ### The Premise
 
-The House is a monstrous Victorian Gothic residence that warps as you explore it, preventing you from advancing by altering its own layout and dimensions in ways that block, confuse, or threaten you with hazards. One player plays the House and the strange powers that animate it. Everyone else chooses an adventurer to enter the House as part of an expedition. The goal of the heroes is to get to the heart of the House and destroy it, ending its reign of evil. The goal of the house is to batter down the heroes, drain them of their humanity, and turn them against each other before finally devouring them.
+The House is a monstrous Victorian Gothic residence that warps as you explore it, preventing you from advancing by altering its own layout and dimensions in ways that block, confuse, or threaten you with hazards. One player plays the House and the strange powers that animate it. Everyone else chooses an adventurer to enter the House as part of an expedition. The goal of the heroes is to get to the heart of the House and destroy it, ending its reign of evil. The goal of the house is to batter down the heroes and turn them against each other before finally devouring them.
 
-The House has a number of creatures at its disposal, but the main threat to the heroes comes from the slow drain of resources they experience while venturing through the house. The Heroes can replenish their supplies by raiding the house, which may annoy the house but does not entitle it to attack the heroes. These supply raids can be traps laid by the house, however, and can lead the heroes into locations where creatures lie in wait.
+The House has a number of creatures at its disposal, but the main threat to the heroes comes from the slow drain of resources they experience while venturing through the house. The Heroes can replenish their supplies by raiding the house, which can lead the heroes into locations where creatures lie in wait.
 
-There is also an ancient presence in the house, some tortured soul that once ruled the estate, who has their own rules for challenging the heroes. Depending on what dark shadow lies across the House, the kind of force the Heart exerts will change. This gives the House even more replay factor. 
+There is also a master of the house, some tortured soul that once ruled the estate, who now guards the dark heart of the house. This creature can be utilized by the house to weaken the heroes, and the choice of master will add some extra rules and unique environments to the game.
 
 Play occurs in the rooms and corridors of The House. These rooms are created from a stack of richly detailed tiles arranged strategically by The House player. The heroes are represented by paper figures that are moved through the map of the house as the players explore, overcome challenges, and uncover secrets. Of particular importance to both heroes and the house are Doors.
 
@@ -56,8 +56,6 @@ I think this concept is a useful oddity. Useful because it supports the premise 
 It also gives the house a "defeated" posture where a room it tried to block can be reached, leading to people advancing when it had wanted them not to. Instead of collecting items, the actual goal is getting forward. This makes things much more coherent as an exploration and adventure game.
 
 It also allows for more "exploration" hazards to be relevant. The biggest exploration hazards are getting lost, getting separated, getting hurt, and running low on supplies. If players are making decisions that allow them to be separated, or if the house has some rules to where it can place rooms so that you can get lost but still find your way back, and if there are trackable resources, then the game makes a more coherent "sense" in play.
-
-
 
 ### Summary of Game
 One of the purest distillations of the concept would be a simple Vikings vs Monster Cave game.
