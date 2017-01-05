@@ -4,6 +4,31 @@ This is a modification of the Delve Deeper boardgame created after playing sever
 
 * [[Designer misc. Notes]]
 
+### The Premise
+
+The House is a monstrous Victorian Gothic residence that warps as you explore it, preventing you from advancing by altering its own layout and dimensions in ways that block, confuse, or threaten you with hazards. One player plays the House and the strange powers that animate it. Everyone else chooses an adventurer to enter the House as part of an expedition. The goal of the heroes is to get to the heart of the House and destroy it, ending its reign of evil. The goal of the house is to batter down the heroes, drain them of their humanity, and turn them against each other before finally devouring them.
+
+The House has a number of creatures at its disposal, but the main threat to the heroes comes from the slow drain of resources they experience while venturing through the house. The Heroes can replenish their supplies by raiding the house, which may annoy the house but does not entitle it to attack the heroes. These supply raids can be traps laid by the house, however, and can lead the heroes into locations where creatures lie in wait.
+
+There is also an ancient presence in the house, some tortured soul that once ruled the estate, who has their own rules for challenging the heroes. Depending on what dark shadow lies across the House, the kind of force the Heart exerts will change. This gives the House even more replay factor. 
+
+Play occurs in the rooms and corridors of The House. These rooms are created from a stack of richly detailed tiles arranged strategically by The House player. The heroes are represented by paper figures that are moved through the map of the house as the players explore, overcome challenges, and uncover secrets. Of particular importance to both heroes and the house are Doors.
+
+Any time a hero enters a door it prompts the House to place create a new room or corridor. Rules will constrain what kind of rooms the house can build each time a door is traversed, so heroes can open doors strategically to enforce the house to create the section of house they were looking for. In this manner the players can "learn" about the house and eventually find the center of it. The house can also use an array of abilities to change the layout, or coerce the players into opening more dangerous doors. The house will actively seek to split up the group of adventurers, to get them lost and confused, and drain them of resources and pit them against each other.
+
+* There may be an Expedition theme which highlights the time and difficulty if traveling to the House.
+* There may be a 'bet' or a 'boast' mechanic to raise your rewards in exchange for upping the dangers.
+* There may be a "Humanity" resource to track how much you have given up to the House.
+* There may be a "Dark Secrets" story card deck which change player scoring conditions as they lose Humanity.
+* There may be rules to track what "floor" you are currently exploring.
+* There may be rules to track the room number you are currently exploring.
+* There may be a "passage of time" mechanic which either spurs player activity, drains resources, or tracks progress.
+* There may be unique configurations, or unique tiles, always used on certain floors, days, or room numbers.
+* There may be a final antagonist at the end of the House for you to fight.
+* There may be a special item, like a Heart of the House, for you to capture and escape with.
+* There may be a Player Faction of monsters which wants to escape the House and also eat the heroes.
+* There may be special "Light at the End" tiles/stories used if the players do escape.
+
 ### The Core Gameplay Loop
 Players are taking the role of adventurers on an expedition to defeat an evil. That's the premise, and the context for their actions. Given that the house expands, and an evil is threatening them, their main verb should be exploration. This exploration makes perfect sense for the genre, the game, and the obvious goals of the players. It also meshes perfectly with expansion.  The house expands, the players explore, the house expands, the players explore...
 
@@ -32,26 +57,7 @@ It also gives the house a "defeated" posture where a room it tried to block can 
 
 It also allows for more "exploration" hazards to be relevant. The biggest exploration hazards are getting lost, getting separated, getting hurt, and running low on supplies. If players are making decisions that allow them to be separated, or if the house has some rules to where it can place rooms so that you can get lost but still find your way back, and if there are trackable resources, then the game makes a more coherent "sense" in play.
 
-### The Premise
 
-The House is a haunted Victorian Gothic residence that warps as you explore it, preventing you from advancing by altering its own layout and dimensions. One player plays the House and controls the strange power that animates the architecture. Everyone else chooses an adventurer and enter the House as part of an expedition. The goal of the heroes is to get to the heart of the House and tear it, ending its reign of evil. The goal of the house is to batter down the heroes, drain them of their humanity, and turn them against each other.
-
-Play occurs in the rooms and corridors of The House. These rooms are created from a stack of richly detailed tiles arranged strategically by The House player. The heroes are represented by paper figures that are moved through the map of the house as the players explore, overcome challenges, and uncover secrets. Of particular importance to both heroes and the house are Doors.
-
-Any time a hero enters a door it prompts the House to place create a new room or corridor. Rules will constrain what kind of rooms the house can build each time a door is traversed, so heroes can open doors strategically to enforce the house to create the section of house they were looking for. In this manner the players can "learn" about the house and eventually find the center of it. The house can also use an array of abilities to change the layout, or coerce the players into opening more dangerous doors. The house will actively seek to split up the group of adventurers, to get them lost and confused, and drain them of resources and pit them against each other.
-
-* There may be an Expedition theme which highlights the time and difficulty if traveling to the House.
-* There may be a 'bet' or a 'boast' mechanic to raise your rewards in exchange for upping the dangers.
-* There may be a "Humanity" resource to track how much you have given up to the House.
-* There may be a "Dark Secrets" story card deck which change player scoring conditions as they lose Humanity.
-* There may be rules to track what "floor" you are currently exploring.
-* There may be rules to track the room number you are currently exploring.
-* There may be a "passage of time" mechanic which either spurs player activity, drains resources, or tracks progress.
-* There may be unique configurations, or unique tiles, always used on certain floors, days, or room numbers.
-* There may be a final antagonist at the end of the House for you to fight.
-* There may be a special item, like a Heart of the House, for you to capture and escape with.
-* There may be a Player Faction of monsters which wants to escape the House and also eat the heroes.
-* There may be special "Light at the End" tiles/stories used if the players do escape.
 
 ### Summary of Game
 One of the purest distillations of the concept would be a simple Vikings vs Monster Cave game.
