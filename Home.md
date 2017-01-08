@@ -6,15 +6,39 @@ This is a modification of the Delve Deeper boardgame created after playing sever
 
 ### The Premise
 
-The House is a monstrous Victorian Gothic residence that warps as you explore it, preventing you from advancing by altering its own layout and dimensions in ways that block, confuse, or threaten you with hazards. One player plays the House and the strange powers that animate it. Everyone else chooses an adventurer to enter the House as part of an expedition. The goal of the heroes is to get to the heart of the House and destroy it, ending its reign of evil. The goal of the house is to batter down the heroes and turn them against each other before finally devouring them.
+Heroes arrive at a monstrous Victorian Gothic residence with only a limited time to stop a terrifying act from taking place. The House warps as they explore it, leading them astray and shifting shape and size to stop them from reaching their goal. One player plays the House and the strange powers that animate it. Everyone else chooses a unique hero as a member of the expedition to stop the house.
 
-The House has a number of creatures at its disposal, but the main threat to the heroes comes from the slow drain of resources they experience while venturing through the house. The Heroes can replenish their supplies by raiding the house, which can lead the heroes into locations where creatures lie in wait.
+In addition to the power to alter its architecture, the House has a number of tortured creatures it can thrust into the path of the expedition. Most are poor souls without any allegiance to the house, but each incarnation of the house has a choice of master monsters to serve as the primary antagonist. These are unique monsters that have special ways of attacking the heroes and give the game special rules which change the parameters for house victory. The one silver lining is that every monster master can be defeated, and doing so will greatly empower the heroes on their journey to the end.
 
-There is also a master of the house, some tortured soul that once ruled the estate, who now guards the dark heart of the house. This creature can be utilized by the house to weaken the heroes, and the choice of master will add some extra rules and unique environments to the game.
+These masters may also come with an additional tile-set to add unique environments to the game. Master Frankenstein would certainly include reanimation laboratories that a Master Werewolf would not.
 
-Play occurs in the rooms and corridors of The House. These rooms are created from a stack of richly detailed tiles arranged strategically by The House player. The heroes are represented by paper figures that are moved through the map of the house as the players explore, overcome challenges, and uncover secrets. Of particular importance to both heroes and the house are Doors.
+The game has two major 'verbs' that describe the action of the game. These are "Explore" the house and "Expand" the map. Most of the many actions each player performs will be done by moving around the house and revealing cards from decks, or by placing cards on the map to expand, remove, or alter the playable area. Strategic placement of new map assets can help the house set up challenges for the expedition, and skillful exploration of the map will allow the heroes to advance more quickly and safely towards their final destination.
 
-Any time a hero enters a door it prompts the House to place create a new room or corridor. Rules will constrain what kind of rooms the house can build each time a door is traversed, so heroes can open doors strategically to enforce the house to create the section of house they were looking for. In this manner the players can "learn" about the house and eventually find the center of it. The house can also use an array of abilities to change the layout, or coerce the players into opening more dangerous doors. The house will actively seek to split up the group of adventurers, to get them lost and confused, and drain them of resources and pit them against each other.
+Expedition resource management will be part of the necessary skill for advancing in the house. Plundering the house for resources and useful clues will may help, but any diverting from the straightest path can put the heroes in great danger.
+
+Of prime importance while exploring is the placement of Doors. Any time the expedition passes through a Door it prompts the house player to create new rooms and corridors to populate that section of the house. Doors come in a few varieties and rules will constrain the types of room which can be built off of certain doors. This gives the players some control over the kind of area they explore, and it gives the house extra incentive to strategically coerce the expedition into areas that are more dangerous.
+
+Winning the game as the heroes means reaching the end of the house's labyrinth and stopping the horrid plan it has. 
+
+Winning the game as the house means blocking the heroes long enough to complete the plan.
+
+In both cases there may be a climactic confrontation with the master of the house, or with the dark heart of the house itself, leading to a finale where one side or the other gets to enjoy their superiority for a moment before the game comes to an actual end.
+
+### Potential Challenges
+
+Making the game fun depends on avoiding boredom while striking the right balance of suspense and action.
+
+The heroes need to be constantly moving and making choices, as well as planning their next move, in a way that feels like they are in control of their own actions. The house should feel like an antagonist and not a godlike pain in the ass. The heroes need ways to outsmart the house, to work together, and to make meaningful choices. If they are stuck in a reactive mindset and forced to continually pay a "tax" to the house in terms of resources and time then the game will feel boring.
+
+The house needs to be able to delay the heroes in order for it to win, but those delays need to strategic and not power abusive. Some of what makes a good house will be the ability to Gamemaster the game, but a house player should be allowed to play for a win and still create an enjoyable experience for everyone. It also needs to have easy ways of creating fun challenges, almost by mistake, and of creating atmosphere just by playing its part. The house should not always be certain what the plan of the heroes is, and to win more than half of the time a house player must embrace its role as a poker player and magician in order to win by bluffing rather than power.
+
+The game also breaks down when character death is introduced. If one hero dies, that player no longer has fun and the rest of the players are likely to have less fun too. The house does not need to kill the players, though technically some creatures may be able to inflict a permanent bad state on a player under certain situations.
+
+One over-arching concept should be that time is an enemy, not a resource. Even in games where time is not a major factor, losing a turn is immensely frustrating. Players should always have freedom of action, even if it is possible that they go "bust" and suffer some negative consequences that do not otherwise impede their ability to actually play. Playing while weakened is more interesting than playing after an imposed pass, especially if they can regain their weakened state. Given that time is an enemy, a player that spends a turn to recover their power will feel in control but will still have expended a turn. The only difference is that it was their choice.
+
+There never actually needs to be a situation where the player cannot advance. If we allow the players to keep advancing while weakened they will eventually reach the end of the game, weak, and be defeated. That is more exciting than early death, better for the flow of the game, and easier for design.
+
+### Hypotheticals
 
 * There may be an Expedition theme which highlights the time and difficulty if traveling to the House.
 * There may be a 'bet' or a 'boast' mechanic to raise your rewards in exchange for upping the dangers.
