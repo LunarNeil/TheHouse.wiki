@@ -24,6 +24,24 @@ Winning the game as the house means blocking the heroes long enough to complete 
 
 In both cases there may be a climactic confrontation with the master of the house, or with the dark heart of the house itself, leading to a finale where one side or the other gets to enjoy their superiority for a moment before the game comes to an actual end.
 
+### Character List
+* [[The Literary Maiden]]
+* [[The Romantic Heroine]]
+* [[The Byronic Heroine]]
+* [[The Nefarious Highwayman]]
+* [[The Monstrous Doctor]]
+* [[The Corrupt Clergy]]
+* [[The Stalwart Captain]]
+
+### Monster List
+* [[The Literary Maiden]]
+* [[The Romantic Heroine]]
+* [[The Byronic Heroine]]
+* [[The Nefarious Highwayman]]
+* [[The Monstrous Doctor]]
+* [[The Corrupt Clergy]]
+* [[The Stalwart Captain]]
+
 ### Potential Challenges
 
 Making the game fun depends on avoiding boredom while striking the right balance of suspense and action.
@@ -37,56 +55,6 @@ The game also breaks down when character death is introduced. If one hero dies, 
 One over-arching concept should be that time is an enemy, not a resource. Even in games where time is not a major factor, losing a turn is immensely frustrating. Players should always have freedom of action, even if it is possible that they go "bust" and suffer some negative consequences that do not otherwise impede their ability to actually play. Playing while weakened is more interesting than playing after an imposed pass, especially if they can regain their weakened state. Given that time is an enemy, a player that spends a turn to recover their power will feel in control but will still have expended a turn. The only difference is that it was their choice.
 
 There never actually needs to be a situation where the player cannot advance. If we allow the players to keep advancing while weakened they will eventually reach the end of the game, weak, and be defeated. That is more exciting than early death, better for the flow of the game, and easier for design.
-
-### Hypotheticals
-
-* There may be an Expedition theme which highlights the time and difficulty if traveling to the House.
-* There may be a 'bet' or a 'boast' mechanic to raise your rewards in exchange for upping the dangers.
-* There may be a "Humanity" resource to track how much you have given up to the House.
-* There may be a "Dark Secrets" story card deck which change player scoring conditions as they lose Humanity.
-* There may be rules to track what "floor" you are currently exploring.
-* There may be rules to track the room number you are currently exploring.
-* There may be a "passage of time" mechanic which either spurs player activity, drains resources, or tracks progress.
-* There may be unique configurations, or unique tiles, always used on certain floors, days, or room numbers.
-* There may be a final antagonist at the end of the House for you to fight.
-* There may be a special item, like a Heart of the House, for you to capture and escape with.
-* There may be a Player Faction of monsters which wants to escape the House and also eat the heroes.
-* There may be special "Light at the End" tiles/stories used if the players do escape.
-
-### The Core Gameplay Loop
-Players are taking the role of adventurers on an expedition to defeat an evil. That's the premise, and the context for their actions. Given that the house expands, and an evil is threatening them, their main verb should be exploration. This exploration makes perfect sense for the genre, the game, and the obvious goals of the players. It also meshes perfectly with expansion.  The house expands, the players explore, the house expands, the players explore...
-
-That's a perfected loop, but it has very little variety. The idea of the house threatening the players served to keep the house feeling menacing, and to empower the house player to do more than automate the house growth. But where does that go?
-
-The house expands, the players explore, the house threatens, the house expands....
-
-In this loop, players may feel that the threat of the house is to dissuade exploration, and that expansion is a consequence of triggering a threat. That doesn't give the players a reward, except perhaps winning, and makes the actual play of the game feel unrewarding. Investigating exciting new rooms should be part of the fun, and a reward aspect, not part of the penalty. So we need to adjust the loop to discourage negative conditioning, to provide the right kinds of challenges, and to provide a reward path. We should also put the players in the position of instigators, not reactors.
-
-* The Players Explore 
-* The House Expands
-
-Then, let us think. What do the players want, excitement aside, to happen so they can win? The adventurers want to reach the bottom or the end and fight the final battle with as little trouble as possible. The house wants the adventurers to fail. We need the house to be able to challenge the players, and the players need ways of circumventing the house's challenges. The game also benefits when all players feel a sense of looming dread and desperation, so a way of increasing tension slowly is needed.
-
-How can we address those needs (tension, challenge, failure, final conflict) with as few additions as possible? The two loop verbs we have right now are Exploration and Expansion.
-
-First, exploration itself should be challenging. This makes expansion also a threat. Second, tension should build over periods of relative calm. Third, failure should be possible if the adventurers are unable to overcome the challenge of exploration. Lastly, the final conflict should happen when the players overcome the challenge of exploring the house.
-
-How does the house challenge players? I would say that expansion is the major way of challenging them. Creating new rooms, reorganizing the old ones, and changing the landscape are ways for the house to literally move the goalposts further away. If the house is treacherous to explore, easy to get lost in, and if time is important, then even an otherwise inactive house can threaten you by making your journey take longer. 
-
-This also makes expansion a form of punishment, rather than the reward and core game mechanic. This would suggest that keeping the house from expanding would be a reward, and that the house does not expand continually. That is actually an interesting concept because it allows us to imagine a situation where the house has a "natural state" where it is predictable and static.
-
-I think this concept is a useful oddity. Useful because it supports the premise (of an angry haunted house) and because it creates a context-ready explanation for how you advance through the game and reach the end of a house that has no end. If the house does, in fact, have a natural state and some degree of underlying predictability then the adventurers can actually attempt to plot a path through it. This makes the House desire to throw players off the path and block them, and if this "pathing duel" between explorers and the house underlies most of the danger then the core concepts work together.
-
-It also gives the house a "defeated" posture where a room it tried to block can be reached, leading to people advancing when it had wanted them not to. Instead of collecting items, the actual goal is getting forward. This makes things much more coherent as an exploration and adventure game.
-
-It also allows for more "exploration" hazards to be relevant. The biggest exploration hazards are getting lost, getting separated, getting hurt, and running low on supplies. If players are making decisions that allow them to be separated, or if the house has some rules to where it can place rooms so that you can get lost but still find your way back, and if there are trackable resources, then the game makes a more coherent "sense" in play.
-
-### Summary of Game
-One of the purest distillations of the concept would be a simple Vikings vs Monster Cave game.
-
-Three warriors with different skills enter the cave. They make boasts and go around doing heroic feats and gathering treasure. The cave gets angry with their hubris. The darkness gets more oppressive as they get deeper. Small mistakes now turn into tragedies. The minor digs they give each other (hoarding food, not sharing ropes, fighting more selfishly) get exacerbated as the cave dials up the punishments. Humanity is lost as greed overtakes them. The warriors begin to turn on each other as things grow dire, and they slay each other. The final warrior, wounded, claws his way to the end and dies of blood loss with his hand on the beating gem of the heart of the cave.
-
-This is a totally reasonable concept and might make a good set to release.
 
 ### Why Gothic?
 The idea behind the Victorian Gothic setting is that it stands out from the pack. Visually, the sumptuous tones of a Castlevania Mansion are appealing and inviting while also scary. Thematically, relatively few games have used the well-established, but woefully under-gamed, motifs of a Giant Haunted Gothic Mansion. Mechanically, a proper looking haunted mansion corridor is easily constructed using square tiles, clutter, and tokens.
@@ -109,11 +77,17 @@ Resources: Exhausting player resources is a great way to drive them into stupid 
 
 Victory: Winning the game is somewhat more complex than a standard fantasy quest setup. I think it is not impossible to imagine the heroes going down, defeating a source of ancient evil before it can plunge the world into a second dark age, and then escaping back to a world of modernity as dawn begins to break. But I do think that there's something a little less compelling about grabbing all the candlesticks from Dracula's best silver set than there is from pilfering from an ancient cave.
 
-### Character List
-* [[The Literary Maiden]]
-* [[The Romantic Heroine]]
-* [[The Byronic Heroine]]
-* [[The Nefarious Highwayman]]
-* [[The Monstrous Doctor]]
-* [[The Corrupt Clergy]]
-* [[The Stalwart Captain]]
+### Hypotheticals
+
+* There may be an Expedition theme which highlights the time and difficulty if traveling to the House.
+* There may be a 'bet' or a 'boast' mechanic to raise your rewards in exchange for upping the dangers.
+* There may be a "Humanity" resource to track how much you have given up to the House.
+* There may be a "Dark Secrets" story card deck which change player scoring conditions as they lose Humanity.
+* There may be rules to track what "floor" you are currently exploring.
+* There may be rules to track the room number you are currently exploring.
+* There may be a "passage of time" mechanic which either spurs player activity, drains resources, or tracks progress.
+* There may be unique configurations, or unique tiles, always used on certain floors, days, or room numbers.
+* There may be a final antagonist at the end of the House for you to fight.
+* There may be a special item, like a Heart of the House, for you to capture and escape with.
+* There may be a Player Faction of monsters which wants to escape the House and also eat the heroes.
+* There may be special "Light at the End" tiles/stories used if the players do escape.
