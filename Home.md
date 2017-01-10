@@ -24,6 +24,8 @@ Winning the game as the house means blocking the heroes long enough to complete 
 
 In both cases there may be a climactic confrontation with the master of the house, or with the dark heart of the house itself, leading to a finale where one side or the other gets to enjoy their superiority for a moment before the game comes to an actual end.
 
+The game has a heavy time basis, because it just seems to make sense and would help keep the game on track toward an ending. Turns may be timed, player action will advance an in-game clock, the day/night cycle creates a pendulum of hero and house advantage, and the game is divided up by days advancing to an end-of-game.
+
 ### Character List
 * [[The Literary Maiden]]
 * [[The Romantic Heroine]]
